@@ -1,4 +1,4 @@
-# DappleAi Research
+# DappleAI Research
 
 Research by [DappleAI](https://dappleai.com) on why powerful AI models still fail everyday users, and the interface infrastructure that fixes it.
 
@@ -13,7 +13,7 @@ This repository indexes the research behind that design; user and market analysi
 | AI usability | Why adoption stalls even as models improve | [Friction by Design](#friction-by-design-a-structural-analysis-of-ais-usability-crisis) |
 | Market structure | Where a crowded, fast-changing AI market leaves everyday users unserved | [The Imperfect, Fast-Growing AI Market](#the-imperfect-fast-growing-artificial-intelligence-market-an-analysis-of-the-current-waves) |
 | Interface design | Replacing open-ended prompting with guided, role-aware workflows | [Litepaper](#the-dappleai-litepaper-the-adaptive-orchestration-layer) |
-| System architecture | Framing, context injection, task structure and model routing as one stack | [Technical Thesis](#the-adaptive-orchestration-layer-a-multi-layer-technical-stack-for-ai-20), [`dapple-core`](https://github.com/dappleAI/dapple-core) |
+| System architecture | Framing, context injection, task structure and model routing as one stack | [Technical Thesis](#the-adaptive-orchestration-layer-a-multi-layer-technical-stack-for-ai-20), [`dapple-core`](https://github.com/DappleAI/dapple-core) |
 | Context engineering | Writing SQL that query planners, DBAs, data pipelines and AI agents can all work with | [Context Engineering for the Database Layer](#context-engineering-for-the-database-layer-structuring-sql-for-planners-pipelines-and-llms), [`sql-composer`](https://crates.io/crates/sql-composer) |
 
 ## Papers
@@ -40,7 +40,7 @@ AI is entering its platform era. Adoption is unprecedented, but utility is still
 
 ### The Adaptive Orchestration Layer: A Multi-Layer Technical Stack for AI 2.0
 
-DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/technical-thesis.pdf) · 2025 · Code: [`dapple-core`](https://github.com/dappleAI/dapple-core)
+DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/technical-thesis.pdf) · 2025 · Code: [`dapple-core`](https://github.com/DappleAI/dapple-core)
 
 Most AI interfaces are built on improvisation, which produces cognitive friction and inconsistent results. This technical thesis argues that usability is infrastructure, not a feature, and adapts the model to the user instead of the reverse. It describes four components: **Dual Phase Context Injection (DPCI)**, which frames a task before refining the output; a **Task Ontology** of structured task packets mapped to roles and focus areas; a **Role Swapping System** that applies identity-specific context automatically; and a **model-agnostic backend** with routing that balances quality, latency and cost. Together they eliminate cold starts, reduce drift across long sessions, and insulate users from churn in the underlying models.
 
@@ -63,7 +63,7 @@ Inventor: Ebony Belhumeur. Implementation: [`dapple-core`](https://github.com/Da
 
 | Repository | Content |
 |---|---|
-| [`dapple-core`](https://github.com/dappleAI/dapple-core) | Rust engine for structured, model-agnostic LLM workflows: playbooks, guided interviews, prompt rendering and multi-model routing, sandboxed workflow execution, and a PostgreSQL data layer. Apache-2.0. |
+| [`dapple-core`](https://github.com/DappleAI/dapple-core) | Rust engine for structured, model-agnostic LLM workflows: playbooks, guided interviews, prompt rendering and multi-model routing, sandboxed workflow execution, and a PostgreSQL data layer. Apache-2.0. |
 | [`sql-composer`](https://crates.io/crates/sql-composer) | SQL pre-processor for composable, commented SQL templates shared across projects (see the Context Engineering paper). [Add the GitHub repo link.] |
 
 ## Applications
