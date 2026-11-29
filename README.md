@@ -64,7 +64,7 @@ Inventor: Ebony Belhumeur. Implementation: [`dapple-core`](https://github.com/Da
 | Repository | Content |
 |---|---|
 | [`dapple-core`](https://github.com/DappleAI/dapple-core) | Rust engine for structured, model-agnostic LLM workflows: playbooks, guided interviews, prompt rendering and multi-model routing, sandboxed workflow execution, and a PostgreSQL data layer. Apache-2.0. |
-| [`sql-composer`](https://crates.io/crates/sql-composer) | SQL pre-processor for composable, commented SQL templates shared across projects (see the Context Engineering paper). [Add the GitHub repo link.] |
+| [`sql-composer`](https://crates.io/crates/sql-composer) | SQL pre-processor for composable, commented SQL templates shared across projects (see the Context Engineering paper). Source: [`soulstompp/sql-composer`](https://github.com/soulstompp/sql-composer). |
 
 ## Applications
 
@@ -73,8 +73,12 @@ The research is applied in DappleAI's guided-workflow platform. Users pick a rol
 ## Team
 
 - [Ebony Belhumeur](https://www.linkedin.com/in/ebelhumeur), Operations Lead & Co-Founder. Independent Researcher
-- [Kenny Flegal](https://www.linkedin.com/in/kFlegal]), Founding Engineer. Relational Database Expert | Rust, SQL
-- [Brian Belhumeur](https://www.linkedin.com/in/[handle]), Technical Advisor & Front-End Architect
+- [Kenny Flegal](https://www.linkedin.com/in/kFlegal), Founding Engineer. Relational Database Expert | Rust, SQL
+- [Brian Belhumeur](https://www.linkedin.com/in/brianbelhumeur/), Technical Advisor & Front-End Architect
 - [Elijah Wilson](https://www.linkedin.com/in/elijah-wilson-401140380/), Community Manager
+
+## License
+
+The papers are licensed under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0) (CC-BY-4.0). You may share and adapt them, including commercially, as long as you credit the authors: DappleAI, or Kenny Flegal for *Context Engineering for the Database Layer*. Everything else in this repository is under the [MIT License](LICENSE).
 
 Contact: [info@dappleai.com](mailto:info@dappleai.com) · [dappleai.com](https://dappleai.com) · [LinkedIn](https://www.linkedin.com/company/dappleai/)
