@@ -57,7 +57,7 @@ Who do we write SQL for? This architectural proposal names five audiences: the d
 | **Dual Phase Context Injection (DPCI)** | Mirrors how people solve problems: first frame the task (goals, constraints, scope), then refine the output (tone, detail, format). Context is selected and delivered only when it improves the result. | Patent pending |
 | **Domain Directed Execution and Task Packet Creation (DDE)** | Gathers what a task needs, packages it into a structured Task Packet, and hands that packet to DPCI for delivery to the model. | Patent pending |
 
-Inventors: Ebony Belhumeur[, other inventors exactly as on the filings]. Implementation: [dapple-core › Core methods](https://github.com/dappleAI/dapple-core#core-methods).
+Inventor: Ebony Belhumeur. Implementation: [`dapple-core`](https://github.com/DappleAI/dapple-core).
 
 ## Code
 
