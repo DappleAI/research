@@ -22,31 +22,31 @@ Start with the Litepaper for the big picture, then Friction by Design for the ev
 
 ### The DappleAI Litepaper: The Adaptive Orchestration Layer
 
-DappleAI · [PDF](papers/dappleai-litepaper.pdf) · September 2025
+DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/dappleai-litepaper.pdf) · September 2025
 
 AI adoption has soared but real utility hasn't. Most interfaces hand users a blank box, and enterprise tools are built for teams most people aren't on. The litepaper argues that foundation models are raw capacity, like an electrical grid, and that the missing piece is a utility layer that makes them usable. It describes DappleAI's three components: a Zero Friction Interface that turns the blank page into guided steps, a Learning Engine that surfaces what users didn't know to ask, and a Flexible Architecture that routes each task to the right model. It closes with DappleAI's commitments on community-led design, privacy and accountable infrastructure.
 
 ### Friction by Design: A Structural Analysis of AI's Usability Crisis
 
-DappleAI · [PDF](papers/friction-by-design.pdf) · 2025
+DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/friction-by-design.pdf) · 2025
 
 Public access to large language models has scaled faster than any prior technology, but meaningful adoption hasn't followed. Drawing on customer conversations, behavioral patterns and third-party research, this paper identifies four root causes: **time to value, required expertise, lack of awareness, and eroding trust**. It defines two underserved segments, *Frustrated Believers* (motivated users who find the path from prompt to payoff slow and draining) and *Apprehensive Avoidants* (people held back by low awareness and low trust). It concludes that access does not equal activation, that leverage requires literacy, and that interfaces are infrastructure.
 
 ### The Imperfect, Fast-Growing Artificial Intelligence Market: An Analysis of the Current Waves
 
-DappleAI · [PDF](papers/ai-market-analysis.pdf) · 2025
+DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/ai-market-analysis.pdf) · 2025
 
 AI is entering its platform era. Adoption is unprecedented, but utility is still gated by user fluency. This paper maps the industry along three forces: lots of people, lots of tools, and lots of change. It groups the competitive landscape into four clusters (foundation models, enterprise copilots, domain-specific tools, and the DIY ecosystem) and identifies the missing wedge: a Canva-like surface for everyday AI use. It then sizes the opportunity, examines adoption data showing a gap between exposure and confidence, and considers the implications for capturing the market.
 
 ### The Adaptive Orchestration Layer: A Multi-Layer Technical Stack for AI 2.0
 
-DappleAI · [PDF](papers/technical-thesis.pdf) · 2025 · Code: [`dapple-core`](https://github.com/dappleAI/dapple-core)
+DappleAI · [PDF](https://github.com/DappleAI/research/releases/download/papers/technical-thesis.pdf) · 2025 · Code: [`dapple-core`](https://github.com/dappleAI/dapple-core)
 
 Most AI interfaces are built on improvisation, which produces cognitive friction and inconsistent results. This technical thesis argues that usability is infrastructure, not a feature, and adapts the model to the user instead of the reverse. It describes four components: **Dual Phase Context Injection (DPCI)**, which frames a task before refining the output; a **Task Ontology** of structured task packets mapped to roles and focus areas; a **Role Swapping System** that applies identity-specific context automatically; and a **model-agnostic backend** with routing that balances quality, latency and cost. Together they eliminate cold starts, reduce drift across long sessions, and insulate users from churn in the underlying models.
 
 ### Context Engineering for the Database Layer: Structuring SQL for Planners, Pipelines, and LLMs
 
-Kenny Flegal · [PDF](papers/context-engineering-database-layer.pdf) · 2025 · Code: [`sql-composer`](https://crates.io/crates/sql-composer)
+Kenny Flegal · [PDF](https://github.com/DappleAI/research/releases/download/papers/context-engineering-database-layer.pdf) · 2025 · Code: [`sql-composer`](https://crates.io/crates/sql-composer)
 
 Who do we write SQL for? This architectural proposal names five audiences: the database engine's query planner, the DBA team, SQL strategists, the data pipeline, and, increasingly, AI agents. It argues that keeping SQL in shareable, compile-time-checked files serves all of them. It introduces SQL Composer, a SQL pre-processor published on crates.io. SQL Composer keeps richly commented, reusable query templates that agents and humans can read, while sending clean SQL to production. The paper ends with an open call to developers, DBAs and data teams to help shape it into a shared protocol for an era in which LLMs bring us all into each other's work.
 
